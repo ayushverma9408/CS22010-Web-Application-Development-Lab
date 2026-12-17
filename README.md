@@ -15,21 +15,54 @@
 
 This repository contains laboratory assignments, practical implementations, explanations, and experiment results for **Web Application Development Lab (CS22010)**, part of the Semester IV B.Tech. CSE curriculum at NIT Silchar.
 
-**Repository focus:** Building, testing, and documenting web applications using the technologies required by each practical assignment.
+**Repository focus:** Developing structured, styled, responsive, and interactive web pages using browser-side web technologies.
 
-**Primary tools/language:** HTML, CSS, JavaScript and assigned frameworks/tools
+**L–T–P–C:** `0-0-2-1`
 
-## Topics covered
+**Primary tools/language:** HTML, CSS, Bootstrap, and JavaScript
 
-The exact experiments will be added as the official lab sheets and instructions are received. The following is a subject-level guide, not a claim that every topic has already been assigned.
 
-- Semantic HTML and page structure
-- CSS layout and responsive design
-- JavaScript and DOM manipulation
-- Forms and client-side validation
-- HTTP, APIs and asynchronous requests
-- Frontend/backend integration (if assigned)
-- Testing, accessibility and deployment
+## Official syllabus
+
+**Course:** Web Application Development Laboratory  
+**Programme:** B.Tech. Computer Science and Engineering · Fourth Semester · Professional Core Laboratory  
+**L–T–P–C:** `0-0-2-1`  
+**Prerequisite:** Not specified in the supplied syllabus.
+
+### Practical syllabus topics
+
+1. **Internet and web fundamentals**
+   - Web architecture
+   - Browser developer tools
+   - Client–server interaction
+   - Cookies
+   - Basic security practices
+2. **HTML**
+   - Semantic elements
+   - Headings, lists, tables, hyperlinks, and images
+   - Forms and iframes
+   - Multi-page website structure and navigation
+3. **CSS**
+   - Selectors; class and ID usage
+   - Inline, internal, and external stylesheets
+   - Text and font styling
+   - Backgrounds and borders
+   - Margins and responsive layouts
+   - Flexbox and Grid
+4. **Bootstrap**
+   - Bootstrap framework for responsive web design
+5. **JavaScript**
+   - Client-side scripting
+   - Variables, data types, and operators
+   - Control structures and functions
+   - Event handling and DOM manipulation
+   - Arrays and objects
+   - Form validation and cookie handling
+   - Interactive and dynamic web pages
+
+### Implementation focus
+
+Practical folders will contain complete web pages or projects, source files, browser screenshots, explanations of HTML/CSS/JavaScript behaviour, and steps to run the work locally.
 
 ## Repository structure
 
@@ -39,8 +72,10 @@ Each practical will have its own folder. The structure below is a starting conve
 Lab-01/
   README.md
   index.html
-  style.css
-  script.js
+  css/
+    style.css
+  js/
+    script.js
   screenshots/
 Lab-02/
   README.md
